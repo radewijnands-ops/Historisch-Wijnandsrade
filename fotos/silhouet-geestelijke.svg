@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#d8cfbf"/>
+      <stop offset=".65" stop-color="#b9ae9b"/>
+      <stop offset="1" stop-color="#8f8472"/>
+    </radialGradient>
+    <linearGradient id="fig" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b2723"/>
+      <stop offset="1" stop-color="#1c1a17"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .35  0 0 0 0 .3  0 0 0 0 .24  0 0 0 .10 0"/></filter>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <g fill="url(#fig)" filter="url(#soft)"><path d="M14 400 C18 350 44 326 88 314 C124 304 150 294 160 280 L200 300 L240 280 C250 294 276 304 312 314 C356 326 382 350 386 400 Z"/><path d="M166 236 C168 256 166 272 158 284 C170 294 186 302 200 304 C214 302 230 294 242 284 C234 272 232 256 234 236 Z"/><path d="M200 132 C236 132 254 160 254 194 C254 214 250 228 244 238 C236 254 222 266 200 268 C178 266 164 254 156 238 C150 228 146 214 146 194 C146 160 164 132 200 132 Z"/><path d="M148 186 C138 184 136 200 140 212 C143 220 148 222 152 220 Z"/><path d="M252 186 C262 184 264 200 260 212 C257 220 252 222 248 220 Z"/><path d="M146 184 C144 142 168 124 200 124 C232 124 256 142 254 184 C246 164 236 152 200 150 C164 152 154 164 146 184 Z"/></g><path d="M160 278 C176 290 224 290 240 278 L242 290 C224 302 176 302 158 290 Z" fill="#0f0e0c"/><rect x="192" y="288" width="16" height="9" rx="2" fill="#e6dccb" opacity=".9"/><g fill="#3a3530" opacity=".8"><circle cx="200" cy="318" r="3"/><circle cx="200" cy="336" r="3"/><circle cx="200" cy="354" r="3"/><circle cx="200" cy="372" r="3"/><circle cx="200" cy="390" r="3"/></g><rect width="400" height="400" filter="url(#grain)"/>
+  <!-- vignet -->
+  <rect width="400" height="400" fill="none" stroke="#5e5446" stroke-opacity=".35" stroke-width="18"/>
+</svg>
